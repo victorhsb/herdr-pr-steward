@@ -1,0 +1,14 @@
+{
+  "title": "My open pull requests",
+  "place": "none",
+  "overlay": { "kind": "dialog", "width": 810, "height": 548 },
+  "palette": [
+    {
+      "title": "My open pull requests",
+      "group": "GitHub",
+      "command": "mod.open",
+      "args": { "name": "my-open-prs" },
+      "words": "github pr prs review checks ci"
+    }
+  ]
+}

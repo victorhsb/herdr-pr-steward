@@ -1,0 +1,9 @@
+{
+  "name": "herdr-pr-steward",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "setup": "node install.js"
+  }
+}

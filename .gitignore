@@ -1,0 +1,4 @@
+.DS_Store
+node_modules/
+my-open-prs/*.d.ts
+my-open-prs/jsconfig.json
