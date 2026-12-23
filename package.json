@@ -1,5 +1,8 @@
 {
   "name": "herdr-pr-steward",
+  "description": "A Herdr App sidebar and searchable dashboard for your open GitHub pull requests.",
+  "license": "MIT",
+  "repository": "github:victorhsb/herdr-pr-steward",
   "private": true,
   "type": "module",
   "scripts": {

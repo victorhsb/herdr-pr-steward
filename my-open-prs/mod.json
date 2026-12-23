@@ -1,7 +1,7 @@
 {
   "title": "My open pull requests",
   "place": "none",
-  "overlay": { "kind": "dialog", "width": 810, "height": 548 },
+  "overlay": { "kind": "dialog", "width": 810, "height": 648 },
   "palette": [
     {
       "title": "My open pull requests",

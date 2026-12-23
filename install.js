@@ -19,7 +19,7 @@ const layout = JSON.parse(readFileSync(layoutPath, "utf8"));
 const changed = addSidebar(layout);
 
 mkdirSync(target, { recursive: true });
-for (const file of ["github.js", "pull.svg", "refresh.svg", "main.js", "mod.json"]) {
+for (const file of ["model.js", "cache.js", "github.js", "pull.svg", "refresh.svg", "main.js", "mod.json"]) {
   copyFileSync(join(source, file), join(target, file));
 }
 app("check", target);

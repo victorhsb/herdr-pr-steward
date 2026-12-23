@@ -1,4 +1,16 @@
 .DS_Store
 node_modules/
+.env
+.env.*
+!.env.example
+
+# Herdr generates these during local checks.
 my-open-prs/*.d.ts
 my-open-prs/jsconfig.json
+
+# Local Herdr homes, live GitHub snapshots and window captures.
+/.herdr-app/
+/data/my-open-prs/
+snapshot.json
+herdr-shot*.png
+/screenshots/
