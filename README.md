@@ -1,6 +1,12 @@
 # Herdr PR Steward
 
+[![CI](https://github.com/victorhsb/herdr-pr-steward/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/victorhsb/herdr-pr-steward/actions/workflows/ci.yml)
+
 Track your open GitHub pull requests below Agents in Herdr App. Expand a stack, find the first failing job, and open its log. The dashboard also includes drafts and private repositories visible to the local GitHub CLI account.
+
+![Herdr PR Steward dashboard showing a three-PR stack, a merge conflict, requested changes and a draft](docs/images/dashboard.png)
+
+*All screenshots use fictional pull requests.*
 
 ## Install or update
 
@@ -20,10 +26,14 @@ The installer copies [my-open-prs](my-open-prs/) into `~/.config/herdr-app/mods/
 
 ## Sidebar
 
+<img align="right" width="286" src="docs/images/sidebar.png" alt="Compact Herdr sidebar showing stack positions, merge readiness and check bars">
+
 - Click a stack heading to fold or expand it. Stacks and standalone PRs are ordered by their latest update. Each stack keeps GitHub's bottom-to-top positions even when a filter hides some members.
 - Click a title to open the PR. Click the status or check bar to inspect jobs in Herdr. Hover for the full title, branch, review, and merge state.
 - Click the red count to toggle failing CI only. Click **Pull requests** for the full dashboard.
 - Drag the divider to resize. Hide the section in **Settings → Look → Pull requests** or switch back with `herdr-app do layout.switch --name main`.
+
+<br clear="right">
 
 ## Dashboard
 
@@ -40,6 +50,8 @@ Open **My open pull requests** from the command palette with Ctrl+Shift+P on Lin
 | Esc | Leave search, collapse details, then close |
 
 Letter shortcuts stay inactive while typing. Click a card's status or bar to expand it. Jobs with an HTTPS link have an arrow and open the provider's job page. **Discussion** counts PR conversation comments. **Inline** counts review comments and replies from submitted reviews, including dismissed reviews and resolved threads. Neither count indicates unread items.
+
+![Needs attention filter showing an approved PR blocked by a failed offline download test, with links to individual jobs](docs/images/checks.png)
 
 ## Reading the signals
 
@@ -60,6 +72,8 @@ The two views share a snapshot in `~/.config/herdr-app/data/my-open-prs/cache/sn
 On a failed refresh, the previous results are marked stale. Stale data cannot show a ready badge or send a notification. A login error clears the displayed list. If a snapshot cannot be saved, including when it exceeds Herdr's 1 MiB read limit, the live result still displays and notifications are suppressed for that refresh.
 
 ## Develop
+
+GitHub Actions checks JavaScript syntax and runs the test suite on Linux (Node.js 20 and 24) and macOS (Node.js 24). Run the native Herdr check locally.
 
 ```sh
 node --test
